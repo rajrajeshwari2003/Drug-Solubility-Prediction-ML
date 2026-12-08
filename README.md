@@ -121,15 +121,6 @@ Through this project, I gained practical experience in:
 - Comparing model performance.
 - Visualizing model predictions using Matplotlib.
 
-## 🚀 Future Improvements
-
-- Perform detailed Exploratory Data Analysis (EDA).
-- Experiment with additional regression algorithms.
-- Apply hyperparameter tuning.
-- Explore feature importance.
-- Improve prediction performance.
-- Build an interactive application for solubility prediction.
-
 ## 📁 Project Structure
 
 ```text
